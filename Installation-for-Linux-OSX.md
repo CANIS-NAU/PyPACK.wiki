@@ -1,6 +1,6 @@
 1. The first step is to download Python 3.7 Anaconda from: https://www.anaconda.com/distribution/#download-section
 2. Download Docker from https://www.docker.com/get-started
-### NOTE: Windows 10 Home does not work as of now, you need at least Windows 10 Pro.
+##### NOTE: Windows 10 Home does not work as of now, you need at least Windows 10 Pro.
 3. Open a Terminal (Linux) or Command Prompt (Mac)
 4. Run the command '''conda install -c canis-lab pypack'''
 5. Once installed you can now run PyPACK's Code and GUI!
