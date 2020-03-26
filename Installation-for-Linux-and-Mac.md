@@ -10,7 +10,7 @@ conda activate pypack
 conda install -c canis-lab pypack
 pip install shapely docker pyqtgraph mordecai
 ```
-5. 
+5. After packages are installed, run the final command:
 ```
 conda activate pypack
 ```
