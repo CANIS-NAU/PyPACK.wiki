@@ -1,7 +1,7 @@
 1. If you haven't already run the command ```conda activate pypack```
 2. Once, completed run the command ```pypack_gui```
 3. The GUI will then display similar to the below image:
-
+[[GUI_Displau.png|GUI Image]]
 4. The steps then for generating your first map is:
    * Select TSV (Tab Separated Files) or CSV (Comma Separated Values)
    * Select the input file using the <b> Browse for Input File </b>
