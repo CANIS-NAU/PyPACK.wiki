@@ -4,3 +4,5 @@
 3. Open a Terminal (Linux) or Command Prompt (Mac)
 4. Run the command '''conda install -c canis-lab pypack'''
 5. Once installed you can now run PyPACK's Code and GUI!
+
+More Information on Anaconda can be found here: https://docs.anaconda.com/anaconda-cloud/user-guide/howto/#use-packages
