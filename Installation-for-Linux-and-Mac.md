@@ -3,11 +3,12 @@
    #### NOTE: Windows 10 Home does not work as of now, you need at least Windows 10 Pro.
 3. Open a Terminal (Linux) or Command Prompt (Mac)
 4. Run the commands:
-```conda config --add channels conda-forge
-   conda create -n pypack
-   conda activate pypack
-   conda install -c canis-lab pypack
-   pip install shapely docker pyqtgraph mordecai
+```
+conda config --add channels conda-forge
+conda create -n pypack
+conda activate pypack
+conda install -c canis-lab pypack
+pip install shapely docker pyqtgraph mordecai
 ```
 5. 
 ```
