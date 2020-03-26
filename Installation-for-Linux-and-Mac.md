@@ -3,12 +3,12 @@
    #### NOTE: Windows 10 Home does not work as of now, you need at least Windows 10 Pro.
 3. Open a Terminal (Linux) or Command Prompt (Mac)
 4. Run the commands:
- '''conda config --add channels conda-forge
+ ```conda config --add channels conda-forge
     conda create -n pypack
     conda activate pypack
     conda install -c canis-lab pypack
-    pip install shapely docker pyqtgraph mordecai'''
-
-5. Once installed you can now run PyPACK's Code and GUI!
+    pip install shapely docker pyqtgraph mordecai```
+5. '''conda activate pypack'''
+6. Once installed you can now run PyPACK's Code and GUI!
 
 More Information on Anaconda can be found here: https://docs.anaconda.com/anaconda-cloud/user-guide/howto/#use-packages
