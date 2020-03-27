@@ -32,3 +32,9 @@ Generating a Heatmap should result in a similar image in PNG format and a CSV fi
 Generating an Overlay Map should result in a similar image in PNG format and a CSV file with the columns 'locs' at the end.
 
 <img width="555" alt="overlays" src="https://user-images.githubusercontent.com/22155398/77783893-de562380-7016-11ea-82ac-ca67ffb89c8b.png">
+
+### Webscraping Outputs
+
+When selecting a column to scrape the URLs inside that column, running the 'Scrape Websites' will result in a CSV file with the scraped web content called: ```scraped_website_data.csv```, you will also get an output file called: ```scraped_website_data_locs.csv```
+
+You can then run the scrapwed_website_data_locs.csv through the GUI by loading it, and then selecting the column to generate the maps.
