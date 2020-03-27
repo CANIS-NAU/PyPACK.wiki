@@ -16,20 +16,17 @@
 
 ## Outputs from the GUI
 
-Generating a Choropleth Map should result in an image and a CSV file with the column 'locs' at the end.
-
-<b> Choropleth Map Output </b>
+### Choropleth Outputs
+Generating a Choropleth Map should result in an image in PNG format and a CSV file with the column 'locs' at the end.
 
 ![choropleth](https://user-images.githubusercontent.com/22155398/77783094-7eab4880-7015-11ea-81f4-6a1124f2a7bb.png)
 
-Generating a Heatmap should result in a similar image and a CSV file with the column 'locs' at the end.
-
-<b> Heatmap Output </b>
+### Heatmap Outputs
+Generating a Heatmap should result in a similar image in PNG format and a CSV file with the column 'locs' at the end.
 
 <img width="358" alt="heatmap" src="https://user-images.githubusercontent.com/22155398/77783105-82d76600-7015-11ea-9145-8639b2d039cc.png">
 
-Generating an Overlay Map should result in a similar image and a CSV file with the columns 'locs' at the end.
-
-<b> Overlay Output </b>
+### Overlay Outputs
+Generating an Overlay Map should result in a similar image in PNG format and a CSV file with the columns 'locs' at the end.
 
 <img width="555" alt="overlays" src="https://user-images.githubusercontent.com/22155398/77783893-de562380-7016-11ea-82ac-ca67ffb89c8b.png">
