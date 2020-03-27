@@ -1,1 +1,0 @@
-![GUI Example]([[GUI_Display.png]])
