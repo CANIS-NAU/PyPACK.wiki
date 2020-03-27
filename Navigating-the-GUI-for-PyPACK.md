@@ -32,4 +32,4 @@ Generating an Overlay Map should result in a similar image and a CSV file with t
 
 <b> Overlay Output </b>
 
-![overlay](https://user-images.githubusercontent.com/22155398/77783110-84a12980-7015-11ea-94dc-bc09f39d7fe0.png)
+<img width="555" alt="overlays" src="https://user-images.githubusercontent.com/22155398/77783893-de562380-7016-11ea-82ac-ca67ffb89c8b.png">
