@@ -6,13 +6,13 @@
 <b> Picture of the GUI </b>
 <img width="768" alt="GUI_Display" src="https://user-images.githubusercontent.com/22155398/77783481-2de81f80-7016-11ea-8b93-2d7bb784054c.png">
 4. The steps then for generating your first map is:
-   * Select TSV (Tab Separated Files) or CSV (Comma Separated Values)
-   * Select the input file using the <b> Browse for Input File </b>
-   * Select the output file using the <b> Browse for Output Directory </b>
-   * Select the Shapefile you care to parse using the <b> Browse for Shape File </b>
-   * Select the column from the CSV/TSV File you wish to parse (this column should contain the data you wish to 
+   - Select TSV (Tab Separated Files) or CSV (Comma Separated Values)
+   - Select the input file using the <b> Browse for Input File </b>
+   - Select the output file using the <b> Browse for Output Directory </b>
+   - Select the Shapefile you care to parse using the <b> Browse for Shape File </b>
+   - Select the column from the CSV/TSV File you wish to parse (this column should contain the data you wish to 
      analyze
-   * Select one of the four options in the bottom right corner
+   - Select one of the four options in the bottom right corner
 
 ## Outputs from the GUI
 
