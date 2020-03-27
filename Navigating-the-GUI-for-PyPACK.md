@@ -1,3 +1,5 @@
+### Running the GUI
+
 1. If you haven't already run the command ```conda activate pypack```
 2. Once, completed run the command ```pypack_gui```
 3. The GUI will then display similar to the below image:
@@ -11,6 +13,8 @@
    * Select the column from the CSV/TSV File you wish to parse (this column should contain the data you wish to 
      analyze
    * Select one of the four options in the bottom right corner
+
+## Outputs from the GUI
 
 Generating a Choropleth Map should result in an image and a CSV file with the column 'locs' at the end.
 <b> Choropleth Map Output </b>
