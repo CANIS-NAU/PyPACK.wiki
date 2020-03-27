@@ -1,4 +1,4 @@
-### Running the GUI
+## Running the GUI
 
 1. If you haven't already run the command ```conda activate pypack```
 2. Once, completed run the command ```pypack_gui```
